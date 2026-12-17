@@ -25,10 +25,12 @@ print("Number of lines:", count)
 ```
 ## Sample content of story.txt:
 
+```text
 The sun rises in the east.
 Python is easy to learn.
 Today is a good day.
 We learn programming.
+```
 
 ## Output
 
